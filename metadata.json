@@ -1,0 +1,6 @@
+{
+  "name": "DevFlow AI",
+  "description": "Smart collaborative workspace for projects, interactive drafting, and real-time task management with AI assistance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
